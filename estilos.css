@@ -1,0 +1,19 @@
+body {
+  scroll-behavior: smooth;
+  font-family: Arial, sans-serif;
+  padding-top: 56px; /* Para que el menú fijo no tape el contenido */
+}
+
+.seccion {
+  padding: 60px 0;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+body{background-color:violet;}
